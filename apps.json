@@ -1,0 +1,7 @@
+{
+  "apps": [
+    { "pkg": "com.nilportugues.sonrisa_wifi", "name": "Sonrisa Wi-Fi", "icon": "https://sonrisacode.com/apps/wifi.png" },
+    { "pkg": "com.nilportugues.sonrisa_music_player", "name": "Sonrisa Music Player", "icon": "https://sonrisacode.com/apps/music.png" },
+    { "pkg": "com.nilportugues.sonrisa_photo_gallery", "name": "Sonrisa Gallery", "icon": "https://sonrisacode.com/apps/gallery.png" }
+  ]
+}

@@ -12,6 +12,8 @@
   --gallery-2: #7be38f;
   --wifi: #1e6bff;
   --wifi-2: #7fb0ff;
+  --listavoz: #c9431f;
+  --listavoz-2: #ff8a5c;
   --sun: #ffb020;
   --accent: var(--music);
   --accent-2: var(--music-2);
@@ -33,6 +35,8 @@
     --gallery-2: #a6f3b5;
     --wifi: #4c8dff;
     --wifi-2: #a9c8ff;
+    --listavoz: #ff6d47;
+    --listavoz-2: #ffb08f;
     --shadow: 0 30px 80px -30px rgb(0 0 0 / .8);
   }
   .hero h1 em { background-image: linear-gradient(100deg, var(--accent), var(--accent-2)) !important; }
@@ -40,6 +44,7 @@
 .music { --mark: url("img/music/icon-192.png"); --accent: var(--music); --accent-2: var(--music-2); --deep: color-mix(in srgb, var(--music) 62%, #000); }
 .gallery { --mark: url("img/gallery/icon-192.png"); --accent: var(--gallery); --accent-2: var(--gallery-2); --deep: color-mix(in srgb, var(--gallery) 62%, #000); }
 .wifi { --mark: url("img/wifi/icon-192.png"); --accent: var(--wifi); --accent-2: var(--wifi-2); --deep: color-mix(in srgb, var(--wifi) 62%, #000); }
+.listavoz { --mark: url("img/listavoz/icon-192.png"); --accent: var(--listavoz); --accent-2: var(--listavoz-2); --deep: color-mix(in srgb, var(--listavoz) 62%, #000); }
 
 /* ---------- Base ---------- */
 * { box-sizing: border-box; }
@@ -297,6 +302,7 @@ footer .app-link { display: inline-flex; align-items: center; gap: 10px; }
 .demo { position: relative; display: flex; flex-direction: column; align-items: center; text-decoration: none; color: inherit; }
 .demo.gallery { margin-top: 72px; }
 .demo.wifi { margin-top: 28px; }
+.demo.listavoz { margin-top: 100px; }
 .demo .phone { width: 180px; }
 .demo .screens { position: absolute; inset: 9px; overflow: hidden; border-radius: 34px; background: #0b0b0f; }
 .demo .screens img { position: absolute; inset: 0; border-radius: 0; transform: translateX(100%); transition: transform .55s cubic-bezier(.3,.7,.2,1), opacity .55s; }
@@ -317,6 +323,11 @@ footer .app-link { display: inline-flex; align-items: center; gap: 10px; }
   .demo .phone { width: 29vw; border-radius: 26px; padding: 5px; } .demo .screens { inset: 5px; border-radius: 22px; }
   .demo-icon { width: 44px; height: 44px; border-radius: 12px; top: -12px; left: -10px; }
 }
+/* Four apps in the home hero */
+@media (min-width: 481px) { .duo .demo .phone { width: 150px; } }
+@media (min-width: 481px) and (max-width: 900px) { .duo { gap: 16px; } .duo .demo .phone { width: 19vw; } }
+@media (max-width: 480px) { .duo { gap: 8px; } .duo .demo .phone { width: 21vw; } .demo.listavoz { margin-top: 56px; } }
+@media (max-width: 480px) { .nav .logo { font-size: 0; } .nav-links { gap: 12px; font-size: .85rem; white-space: nowrap; } }
 
 /* ---------- Lightbox ---------- */
 .lightbox { position: fixed; inset: 0; z-index: 100; display: none; align-items: center; justify-content: center; background: rgb(8 6 14 / .9); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }

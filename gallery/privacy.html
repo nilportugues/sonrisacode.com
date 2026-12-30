@@ -24,7 +24,7 @@
 <main>
   <p><a href="./">← Sonrisa Gallery</a></p>
   <h1>Privacy Policy</h1>
-  <p class="meta">Sonrisa Gallery (Android, package <code>com.nilportugues.sonrisa_photo_gallery</code>)<br>Effective date: December 9, 2026</p>
+  <p class="meta">Sonrisa Gallery (Android, package <code>com.nilportugues.sonrisa_photo_gallery</code>)<br>Effective date: December 30, 2026</p>
 
   <div class="summary">
     <p><strong>In short:</strong> Sonrisa Gallery shows the photos and videos that are already on your phone. It has no accounts, no ads and no tracking. Your photos and videos never leave your phone, except the ones you choose to send to a Chromecast, and those travel only over your local Wi‑Fi network. The app sends anonymous usage statistics, which you can turn off in Settings (section 6).</p>
@@ -37,7 +37,7 @@
   <ul>
     <li>We do not ask you to create an account, and we do not collect your name, email address, phone number or location.</li>
     <li>The app contains no advertising and no crash-reporting services, and it does not use the Android advertising ID. Its only analytics is the anonymous usage statistics described in section 6.</li>
-    <li>We never see your photos, your videos, their names, albums, dates or places, or anything you type. The only data that leaves the app for a server is the anonymous usage statistics in section 6.</li>
+    <li>We never see your photos, your videos, their names, albums, dates or places, or anything you type. The only information about your use of the app that it sends to a server is the anonymous usage statistics in section 6. When opened, the app downloads the list of other Sonrisa apps from <code>sonrisacode.com</code>; no information about you or your content is sent with it, but the host of that site (GitHub Pages) receives your IP address, as with any web request.</li>
     <li>We do not sell, rent or share personal data with anyone, and the statistics are never used for advertising.</li>
   </ul>
 
@@ -45,6 +45,7 @@
   <p>To work, the app keeps the following on your phone, in its private storage:</p>
   <ul>
     <li>Your settings (theme, language, grouping and sort order, and whether to show only camera photos or all photos).</li>
+    <li>If you hide photos in the app: only the internal identifiers Android gives those photos. The files are not moved, changed or encrypted, so other apps can still see them.</li>
     <li>Temporary copies of videos converted so an older Chromecast can play them. These are a cache and Android may remove them at any time.</li>
   </ul>
   <p>The app reads the date, size, resolution and folder of your photos and videos to sort and group them, and shows them to you on request; it does not copy or upload this information anywhere. Uninstalling the app deletes all of its data. Android may include app data in your personal device backup, as it does for other apps; that backup is controlled by your Google account settings, not by us.</p>
@@ -53,8 +54,10 @@
   <ul>
     <li><strong>Photos and videos / storage:</strong> to find and show the photos and videos on your device. On Android 14 and later you can grant access to only the items you select. The app does not read your music or audio files and does not use the microphone.</li>
     <li><strong>Deleting photos:</strong> only when you choose "Delete". On Android 11 and later, Android asks for your confirmation before anything is removed. On Android 10 and earlier, the app asks for storage permission to delete.</li>
+    <li><strong>Screen lock (hidden photos):</strong> Android checks your fingerprint, face or PIN. The app only learns whether it succeeded.</li>
+    <li><strong>Saving an edited copy:</strong> when you rotate or crop a photo, a new file is saved on your phone and the original is not changed.</li>
     <li><strong>Notifications and foreground service:</strong> to show a notification while you are casting, so the slideshow keeps running with the screen off.</li>
-    <li><strong>Internet, network and Wi‑Fi state, Wi‑Fi multicast:</strong> to find Chromecast devices on your Wi‑Fi network and send them the photos and videos you choose.</li>
+    <li><strong>Internet, network and Wi‑Fi state, Wi‑Fi multicast:</strong> to find Chromecast devices on your Wi‑Fi network and send them the photos and videos you choose. Internet is also used for the anonymous statistics (section 6) and to download the list of other Sonrisa apps (section 2).</li>
     <li><strong>Wake lock and vibration:</strong> to keep casting while the screen is off, and for subtle touch feedback.</li>
   </ul>
 
@@ -64,7 +67,7 @@
   <h2>6. Anonymous usage statistics</h2>
   <p>To improve the app, Sonrisa Gallery sends anonymous usage statistics. They are on by default and you can turn them off at any time in Settings › "Share anonymous usage statistics".</p>
   <ul>
-    <li><strong>What is sent:</strong> which screens are opened, which buttons, switches and menu options are tapped (by a fixed code, never by label or content), the first launch, session start and length, whether you granted the photos and videos permission, whether a photo or video, a slideshow or a memory was opened (never which one), and when casting to a Chromecast starts.</li>
+    <li><strong>What is sent:</strong> which screens are opened, which buttons, switches and menu options are tapped (by a fixed code, never by label or content), the first launch, session start and length, whether you granted the photos and videos permission, whether a photo or video, a slideshow or a memory was opened (never which one), and when casting to a Chromecast starts. It also records that an edited copy was saved and how many photos were hidden (never which ones).</li>
     <li><strong>Technical details sent with each event:</strong> app version, Android version, phone or tablet, system language and region, light or dark theme and, depending on the app version, the device make and model.</li>
     <li><strong>Identifier:</strong> a random identifier created by the app. It is not your advertising ID, there is no account, and the IP address is not used to locate you. The device ID, Android ID and App Set ID are not used.</li>
     <li><strong>Who receives it:</strong> Amplitude, our analytics provider, acting on our behalf, in its EU data region. Data is sent encrypted (HTTPS) and is not sold or used for advertising. See the <a href="https://amplitude.com/privacy">Amplitude Privacy Notice</a>.</li>

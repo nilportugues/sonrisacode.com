@@ -9,6 +9,7 @@ Static site for **Sonrisa**, a small family of Android apps. Published with GitH
 | Sonrisa Music Player | `music-player/` | 73 | `com.nilportugues.sonrisa_music_player` |
 | Sonrisa Gallery | `gallery/` | 21 | `com.nilportugues.sonrisa_photo_gallery` |
 | Sonrisa Wi‑Fi | `wifi/` | 21 | `com.nilportugues.sonrisa_wifi` |
+| ListaVoz (SayList in English) | `listavoz/` | 74 | `com.nilportugues.sonrisa_voice_reminder` (not on Google Play yet) |
 
 Each folder has an `index.html` (landing page) and a `privacy.html` (privacy policy).
 
@@ -37,7 +38,7 @@ Open <http://localhost:8000>.
 The site must match the apps. When an app changes, check these before publishing:
 
 - Language count (the number of files in the app's `src/i18n/locales`).
-- Privacy claims. The apps send anonymous usage statistics (Amplitude, EU region, on by default, opt-out in Settings). Do not write "no analytics" or "no tracking". The accurate claims are no accounts, no ads and no ad trackers.
+- Privacy claims. Music Player, Gallery and Wi‑Fi send anonymous usage statistics (Amplitude, EU region, on by default, opt-out in Settings). Do not write "no analytics" or "no tracking". The accurate claims are no accounts, no ads and no ad trackers. ListaVoz has no analytics. All four apps fetch `apps.json` from this site when opened.
 - The privacy policy in each app folder, and the Data safety answers on Google Play.
 - Features, screenshots and the Play Store links.
 
