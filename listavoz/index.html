@@ -3,57 +3,49 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ListaVoz · Voice reminders that keep reminding you</title>
-<meta name="description" content="Say it once and ListaVoz sets the alarm or reminder. It can keep reminding you until you mark it done. No accounts, no ads. Coming soon to Google Play.">
+<title>SayList · Voice reminders that keep reminding you</title>
+<meta name="description" content="Say it once and SayList sets the alarm or reminder. It can keep reminding you until you mark it done. No accounts, no ads. Coming soon to Google Play.">
 <link rel="canonical" href="https://sonrisacode.com/listavoz/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sonrisacode.com/listavoz/">
-<meta property="og:title" content="ListaVoz">
+<meta property="og:title" content="SayList">
 <meta property="og:description" content="Voice alarms and reminders that keep reminding you until you do it. No accounts, no ads.">
 <meta property="og:image" content="https://sonrisacode.com/img/listavoz/icon.png">
 <meta name="twitter:card" content="summary">
-<meta name="theme-color" content="#2b6a57">
-<link rel="icon" href="../img/listavoz/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../styles.css">
 <script src="../site.js" defer></script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ListaVoz","alternateName":"SayList","operatingSystem":"Android","applicationCategory":"UtilitiesApplication","url":"https://sonrisacode.com/listavoz/","image":"https://sonrisacode.com/img/listavoz/icon.png"}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SayList","operatingSystem":"Android","applicationCategory":"UtilitiesApplication","url":"https://sonrisacode.com/listavoz/","image":"https://sonrisacode.com/img/listavoz/icon.png"}
 </script>
+<link rel="icon" href="../img/listavoz/icon-192.png">
+<link rel="apple-touch-icon" href="../img/listavoz/icon-192.png">
+<meta name="theme-color" content="#2b6a57">
 </head>
 <body class="listavoz">
 
-<header class="nav">
+<header class="nav app-nav">
   <div class="wrap">
-    <a class="logo" href="../"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#fff" stroke="#17141f" stroke-width="2"/><path d="M9.5 18.5c3.4 4.4 9.6 4.4 13 0" stroke="#17141f" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M10 12.5c1-1.3 2.8-1.3 3.8 0M18.2 12.5c1-1.3 2.8-1.3 3.8 0" stroke="#17141f" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>Sonrisa</a>
-    <nav class="nav-links">
-      <a href="../music-player/"><img src="../img/music/icon-192.png" alt="" width="22" height="22">Music Player</a>
-      <a href="../gallery/"><img src="../img/gallery/icon-192.png" alt="" width="22" height="22">Gallery</a>
-      <a href="../wifi/"><img src="../img/wifi/icon-192.png" alt="" width="22" height="22">Wi‑Fi</a>
-      <a href="../listavoz/" aria-current="page"><img src="../img/listavoz/icon-192.png" alt="" width="22" height="22">ListaVoz</a>
-    </nav>
+    <a class="logo" href="./"><img src="../img/listavoz/icon-192.png" alt="" width="32" height="32">SayList</a>
+    <nav class="nav-links" aria-label="Main"><a class="anchor" href="#screens">Screens</a><a class="anchor" href="#features">Features</a><a class="anchor" href="#faq">FAQ</a><a href="#compare">Compare</a><a href="privacy.html">Privacy</a></nav>
   </div>
 </header>
 
 <main>
-  <section class="hero">
-    <div class="blobs"><div class="blob a"></div><div class="blob b"></div><div class="blob c"></div></div>
+  <section class="hero hero-video">
     <div class="wrap">
       <div>
-        <img class="app-hero-icon reveal" src="../img/listavoz/icon-192.png" alt="ListaVoz icon" width="116" height="116">
-        <h1 class="reveal d1">Say it once.<br><em>Done.</em></h1>
-        <p class="lead reveal d2">Tap the mic, say what you don't want to forget, and ListaVoz saves it with its day and time. If you want, it keeps reminding you until you mark it done.</p>
-        <div class="get reveal d3"><span class="ghost-btn">Coming soon to Google Play</span></div>
+        <img class="app-hero-icon reveal" src="../img/listavoz/icon-192.png" alt="SayList icon" width="116" height="116">
+        <h1 class="reveal d1">Say a reminder. It won’t let you forget.</h1>
+        <div class="get"><span class="ghost-btn">Coming soon to Google Play</span></div>
       </div>
-      <div class="stage reveal d2" aria-hidden="true">
-        <div class="phone p2"><img src="../img/listavoz/agenda.jpg" alt="" width="540" height="1200"></div>
-        <div class="phone p3"><img src="../img/listavoz/listening.jpg" alt="" width="540" height="1200"></div>
-        <div class="phone p1"><img src="../img/listavoz/today.jpg" alt="" width="540" height="1200"></div>
-        <div class="badge-float one">🎙️ Just say it</div>
-        <div class="badge-float two">🔔 Until you tap Done</div>
-      </div>
+      <figure class="player reveal d2">
+  <video data-src="../video/listavoz/en.mp4" poster="../video/listavoz/en.jpg" width="1280" height="720" muted loop playsinline preload="none" aria-label="SayList promo video, 32 seconds"></video>
+  <div class="player-bar"><button type="button" class="p-play" aria-label="Play video">Play</button><button type="button" class="p-sound" aria-pressed="false">Sound off</button></div>
+  <noscript><a href="../video/listavoz/en.mp4">Watch the video</a></noscript>
+</figure>
     </div>
   </section>
 
@@ -75,7 +67,7 @@
     </div>
     <div class="shots" id="shots">
       <figure class="shot"><button data-zoom="../img/listavoz/today@2x.jpg" data-caption="Today"><div class="phone"><img src="../img/listavoz/today.jpg" alt="Today screen with the next reminder" width="540" height="1200" loading="lazy"></div></button><figcaption>Today<span>The next thing, up front</span></figcaption></figure>
-      <figure class="shot"><button data-zoom="../img/listavoz/listening@2x.jpg" data-caption="Just say it"><div class="phone"><img src="../img/listavoz/listening.jpg" alt="ListaVoz listening" width="540" height="1200" loading="lazy"></div></button><figcaption>Just say it<span>Tap the mic and talk</span></figcaption></figure>
+      <figure class="shot"><button data-zoom="../img/listavoz/listening@2x.jpg" data-caption="Just say it"><div class="phone"><img src="../img/listavoz/listening.jpg" alt="SayList listening" width="540" height="1200" loading="lazy"></div></button><figcaption>Just say it<span>Tap the mic and talk</span></figcaption></figure>
       <figure class="shot"><button data-zoom="../img/listavoz/added@2x.jpg" data-caption="Saved"><div class="phone"><img src="../img/listavoz/added.jpg" alt="Confirmation of a new reminder" width="540" height="1200" loading="lazy"></div></button><figcaption>Saved<span>With Undo right there</span></figcaption></figure>
       <figure class="shot"><button data-zoom="../img/listavoz/notdone@2x.jpg" data-caption="Not done"><div class="phone"><img src="../img/listavoz/notdone.jpg" alt="A reminder marked as not done" width="540" height="1200" loading="lazy"></div></button><figcaption>Not done<span>It stays in sight</span></figcaption></figure>
       <figure class="shot"><button data-zoom="../img/listavoz/agenda@2x.jpg" data-caption="Agenda"><div class="phone"><img src="../img/listavoz/agenda.jpg" alt="Monthly agenda" width="540" height="1200" loading="lazy"></div></button><figcaption>Agenda<span>Day by day</span></figcaption></figure>
@@ -102,7 +94,13 @@
           <p>Say "pay the rent tomorrow at 9 am and keep reminding me", or turn it on in the reminder's menu. If you don't mark it done, it reminds you again: after a few minutes, then every hour, then once a day, for up to a week.</p>
           <ul><li>Tap Done on the alert and it stops</li><li>Quiet at night after the first hour</li><li>Free for one thing at a time; with Plus, as many as you want</li></ul>
         </div>
-        <div class="row-media reveal d1"><div class="pair"><div class="phone sm"><img src="../img/listavoz/today.jpg" alt="Offer to keep reminding" width="540" height="1200" loading="lazy"></div><div class="phone sm"><img src="../img/listavoz/notdone.jpg" alt="Not done reminder" width="540" height="1200" loading="lazy"></div></div></div>
+        <div class="row-media">
+          <figure class="player tall">
+            <video data-src="../video/listavoz/en-insist.mp4" poster="../video/listavoz/en-insist.jpg" width="720" height="1280" muted loop playsinline preload="none" aria-label="SayList reminds you again until you tap Done, 15 second video"></video>
+            <div class="player-bar"><button type="button" class="p-play" aria-label="Play video">Play</button><button type="button" class="p-sound" aria-pressed="false">Sound off</button></div>
+            <noscript><a href="../video/listavoz/en-insist.mp4">Watch the video</a></noscript>
+          </figure>
+        </div>
       </div>
 
       <div class="row">
@@ -137,9 +135,9 @@
       <h2>Your reminders stay yours.</h2>
       <p>No accounts, no ads and no analytics. Your reminders are stored on your phone and we never receive them. Your phone's speech recognition service turns your voice into text and may use the internet.</p>
       <div class="stats">
-        <div><b>0</b><span>accounts</span></div>
-        <div><b>0</b><span>ads</span></div>
-        <div><b>0</b><span>analytics</span></div>
+        <div><b>100%</b><span>account-free</span></div>
+        <div><b>100%</b><span>ad-free</span></div>
+        <div><b>100%</b><span>analytics-free</span></div>
       </div>
       <a class="link" href="privacy.html">Read the privacy policy →</a>
     </div>
@@ -149,13 +147,13 @@
     <div class="wrap">
       <div class="section-head center reveal"><span class="eyebrow">FAQ</span><h2>Questions? Answers.</h2></div>
       <div class="faq">
-        <details class="reveal"><summary>When can I get it?</summary><p>Soon. ListaVoz is not on Google Play yet.</p></details>
+        <details class="reveal"><summary>When can I get it?</summary><p>Soon. SayList is not on Google Play yet.</p></details>
         <details class="reveal"><summary>How long does it keep reminding me?</summary><p>It reminds you again after a few minutes, then every hour, then once a day, for up to a week. After the first hour it stays quiet at night. Tap Done and it stops.</p></details>
         <details class="reveal"><summary>What happens if I don't open the app?</summary><p>It keeps going, for up to a week each time. If you force stop the app, it stays quiet until you open it again.</p></details>
         <details class="reveal"><summary>What is free and what is Plus?</summary><p>Regular alarms and reminders are always free. Free also keeps reminding you about one thing at a time, and shows one phone calendar. Plus adds insisting on as many things as you want, repeating every few hours, all your calendars and the daily summary. It is free for 7 days, no card needed, then it is a paid subscription or one-time purchase.</p></details>
         <details class="reveal"><summary>Does it need an internet connection?</summary><p>Your reminders live on your phone. Turning voice into text is done by your phone's own speech recognition service, which may need a connection. You can also type.</p></details>
         <details class="reveal"><summary>What is it called on my phone?</summary><p>The name follows your phone's language. In English it is SayList.</p></details>
-        <details class="reveal"><summary>The alerts are not ringing. What can I do?</summary><p>Some phones limit apps in the background. In the app's settings, tap "Alerts not ringing?" and allow ListaVoz to run unrestricted.</p></details>
+        <details class="reveal"><summary>The alerts are not ringing. What can I do?</summary><p>Some phones limit apps in the background. In the app's settings, tap "Alerts not ringing?" and allow SayList to run unrestricted.</p></details>
       </div>
     </div>
   </section>
@@ -164,7 +162,7 @@
     <div class="cta reveal">
       <img class="app-icon" src="../img/listavoz/icon-192.png" alt="" width="84" height="84">
       <h2>Stop forgetting.</h2>
-      <p>ListaVoz is coming soon to Google Play.</p>
+      <p>SayList is coming soon to Google Play.</p>
     </div>
   </section>
 </main>
@@ -172,11 +170,12 @@
 <footer>
   <div class="wrap">
     <div class="cols">
-      <div><a class="logo" href="../">Sonrisa</a><p class="muted">Little Android apps that make you smile.</p></div>
-      <div><h5>Apps</h5><ul><li><a class="app-link" href="../music-player/"><img src="../img/music/icon-192.png" alt="" width="22" height="22">Music Player</a></li><li><a class="app-link" href="../gallery/"><img src="../img/gallery/icon-192.png" alt="" width="22" height="22">Gallery</a></li><li><a class="app-link" href="../wifi/"><img src="../img/wifi/icon-192.png" alt="" width="22" height="22">Wi‑Fi</a></li><li><a class="app-link" href="./"><img src="../img/listavoz/icon-192.png" alt="" width="22" height="22">ListaVoz</a></li></ul></div>
+      <div><a class="logo" href="./"><img src="../img/listavoz/icon-192.png" alt="" width="32" height="32">SayList</a><p class="muted">Say it once and it’s saved as a reminder.</p></div>
+      <div id="compare"><h5>Compare</h5><ul><li><a href="vs-google-tasks.html">vs Google Tasks</a></li><li><a href="vs-todoist.html">vs Todoist</a></li><li><a href="vs-any-do.html">vs Any.do</a></li><li><a href="alternativa-ticktick.html" hreflang="es">Alternativa a TickTick (ES)</a></li></ul></div>
       <div><h5>Legal</h5><ul><li><a href="privacy.html">Privacy policy</a></li></ul></div>
-      <div><h5>Support</h5><ul><li><a href="#faq">FAQ</a></li><li><a href="alternativa-ticktick.html" hreflang="es">Alternativa a TickTick (ES)</a></li><li><a href="mailto:nilopc@gmail.com">Contact us</a></li></ul></div>
+      <div><h5>Support</h5><ul><li><a href="#faq">FAQ</a></li><li><a href="mailto:nilopc@gmail.com">Contact us</a></li></ul></div>
     </div>
+    <div class="more-apps"><h5>More apps</h5><ul><li><a href="../music-player/"><img src="../img/music/icon-192.png" alt="" width="44" height="44" loading="lazy"><span><strong>Sonrisa Music Player</strong>Your local music, beautiful and fast.</span></a></li><li><a href="../gallery/"><img src="../img/gallery/icon-192.png" alt="" width="44" height="44" loading="lazy"><span><strong>Sonrisa Gallery</strong>Your photos, sorted by day, week, month or year.</span></a></li><li><a href="../wifi/"><img src="../img/wifi/icon-192.png" alt="" width="44" height="44" loading="lazy"><span><strong>Sonrisa Wi‑Fi</strong>Scan your router’s sticker and connect.</span></a></li></ul></div>
     <div class="fine"><span>© 2026 Sonrisa Code, made by <a class="by" href="https://nilportugues.com">NilPortugues.com</a></span><span>Google Play and the Google Play logo are trademarks of Google LLC.</span></div>
   </div>
 </footer>

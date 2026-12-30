@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sonrisa Gallery · Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
 <style>
   :root { --bg: #ffffff; --fg: #1d1e24; --muted: #5d606b; --line: #e4e5ea; --accent: #0f9d42; }
   @media (prefers-color-scheme: dark) { :root { --bg: #0e0f14; --fg: #ecedf2; --muted: #a3a6b3; --line: #262833; --accent: #3fd474; } }
@@ -19,10 +23,20 @@
   li { margin: .3em 0; }
   code { font-size: .9em; }
 </style>
+<link rel="icon" href="../img/gallery/icon-192.png">
+<link rel="apple-touch-icon" href="../img/gallery/icon-192.png">
+<meta name="theme-color" content="#0dae47">
 </head>
-<body>
+<body class="gallery">
+
+<header class="nav app-nav">
+  <div class="wrap">
+    <a class="logo" href="./"><img src="../img/gallery/icon-192.png" alt="" width="32" height="32">Sonrisa Gallery</a>
+    <nav class="nav-links" aria-label="Main"><a href="#compare">Compare</a><a href="privacy.html" aria-current="page">Privacy</a><a class="nav-cta" href="https://play.google.com/store/apps/details?id=com.nilportugues.sonrisa_photo_gallery">Get it</a></nav>
+  </div>
+</header>
+
 <main>
-  <p><a href="./">← Sonrisa Gallery</a></p>
   <h1>Privacy Policy</h1>
   <p class="meta">Sonrisa Gallery (Android, package <code>com.nilportugues.sonrisa_photo_gallery</code>)<br>Effective date: December 30, 2026</p>
 
@@ -93,5 +107,17 @@
   <h2>12. Contact</h2>
   <p><a href="mailto:nilopc@gmail.com">nilopc@gmail.com</a></p>
 </main>
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div><a class="logo" href="./"><img src="../img/gallery/icon-192.png" alt="" width="32" height="32">Sonrisa Gallery</a><p class="muted">Your photos, sorted by day, week, month or year.</p></div>
+      <div id="compare"><h5>Compare</h5><ul><li><a href="vs-google-photos.html">vs Google Photos</a></li><li><a href="vs-a-plus-gallery.html">vs A+ Gallery</a></li><li><a href="vs-piktures.html">vs Piktures</a></li><li><a href="ver-fotos-en-tele.html" hreflang="es">Fotos en la tele sin nube (ES)</a></li></ul></div>
+      <div><h5>Legal</h5><ul><li><a href="privacy.html">Privacy policy</a></li></ul></div>
+      <div><h5>Support</h5><ul><li><a href="./#faq">FAQ</a></li><li><a href="mailto:nilopc@gmail.com">Contact us</a></li></ul></div>
+    </div>
+    <div class="more-apps"><h5>More apps</h5><ul><li><a href="../music-player/"><img src="../img/music/icon-192.png" alt="" width="44" height="44" loading="lazy"><span><strong>Sonrisa Music Player</strong>Your local music, beautiful and fast.</span></a></li><li><a href="../wifi/"><img src="../img/wifi/icon-192.png" alt="" width="44" height="44" loading="lazy"><span><strong>Sonrisa Wi‑Fi</strong>Scan your router’s sticker and connect.</span></a></li><li><a href="../listavoz/"><img src="../img/listavoz/icon-192.png" alt="" width="44" height="44" loading="lazy"><span><strong>SayList</strong>Say it once and it’s saved as a reminder.</span></a></li></ul></div>
+    <div class="fine"><span>© 2026 Sonrisa Code, made by <a class="by" href="https://nilportugues.com">NilPortugues.com</a></span><span>Google Play and the Google Play logo are trademarks of Google LLC.</span></div>
+  </div>
+</footer>
 </body>
 </html>

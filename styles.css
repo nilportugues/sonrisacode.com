@@ -87,12 +87,7 @@ section { position: relative; }
 .ghost-btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 22px; border-radius: 16px; text-decoration: none; font-weight: 600; border: 1px solid var(--line); background: var(--surface); transition: border-color .2s, transform .2s; }
 .ghost-btn:hover { border-color: var(--accent); transform: translateY(-2px); }
 
-.qr-card { display: flex; align-items: center; gap: 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 10px 18px 10px 10px; }
-.qr-card img { width: 92px; height: 92px; border-radius: 12px; background: #fff; }
-.qr-card strong { display: block; font-size: .95rem; }
-.qr-card span { font-size: .85rem; color: var(--muted); }
 .get { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
-@media (hover: none) and (pointer: coarse) { .qr-card { display: none; } }
 
 /* ---------- Phone mockup ---------- */
 .phone {
@@ -258,8 +253,6 @@ section { position: relative; }
 .cta h2 { font-size: clamp(2.4rem, 6vw, 4.4rem); font-weight: 800; }
 .cta p { font-size: 1.15rem; opacity: .9; margin: 16px auto 32px; max-width: 520px; }
 .cta .get { justify-content: center; }
-.cta .qr-card { background: rgb(255 255 255 / .14); border-color: rgb(255 255 255 / .25); color: #fff; }
-.cta .qr-card span { color: rgb(255 255 255 / .8); }
 
 /* ---------- Home: app showcases ---------- */
 .showcase { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; border-radius: 40px; padding: clamp(28px, 5vw, 64px); background: var(--surface); border: 1px solid var(--line); overflow: hidden; position: relative; isolation: isolate; }
@@ -356,3 +349,82 @@ footer .app-link { display: inline-flex; align-items: center; gap: 10px; }
 }
 footer .fine a.by { color: var(--fg); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 footer .fine a.by:hover { color: var(--accent); }
+
+footer .compare { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; margin-top: 40px; font-size: .9rem; }
+@media (max-width: 760px) { footer .compare { grid-template-columns: 1fr 1fr; } }
+
+/* ---------- Per-app brand header and "More apps" footer strip ---------- */
+.app-nav .logo img { width: 32px; height: 32px; border-radius: 9px; }
+.app-nav .wrap { height: auto; min-height: 68px; flex-wrap: wrap; gap: 4px 16px; padding-top: 8px; padding-bottom: 8px; }
+.app-nav .nav-links .nav-cta { color: #fff; background: var(--deep); padding: 6px 14px; border-radius: 999px; }
+footer .more-apps { margin-top: 48px; }
+footer .more-apps ul { grid-template-columns: repeat(3, 1fr); gap: 16px; }
+footer .more-apps li { margin: 0; }
+footer .more-apps a { display: flex; gap: 12px; align-items: center; height: 100%; padding: 14px; border: 1px solid var(--line); border-radius: 18px; font-size: .88rem; line-height: 1.4; }
+footer .more-apps a:hover { border-color: var(--accent); }
+footer .more-apps img { width: 44px; height: 44px; border-radius: 12px; flex: none; }
+footer .more-apps strong { display: block; font-size: .98rem; }
+@media (max-width: 760px) { footer .more-apps ul { grid-template-columns: 1fr; } }
+@media (max-width: 640px) { .app-nav .nav-links .anchor { display: none; } .app-nav .nav-links img { display: block; } }
+@media (max-width: 480px) { .nav.app-nav .logo { font-size: 1.05rem; } }
+
+/* ---------- Promo videos ---------- */
+.player { position: relative; margin: 0; width: 100%; }
+.player video, .clip { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 22px; border: 1px solid var(--line); background: var(--bg-2); box-shadow: 0 40px 80px -48px var(--accent); }
+.player.tall { max-width: 300px; margin-inline: auto; }
+.player.tall video { aspect-ratio: 9 / 16; border-radius: 30px; }
+.player-bar { display: flex; justify-content: center; gap: 10px; margin-top: 14px; }
+.player-bar button { font: 600 .88rem/1 Inter, system-ui, sans-serif; color: var(--fg); background: transparent; border: 1px solid var(--line); border-radius: 999px; padding: 11px 18px; min-height: 40px; cursor: pointer; }
+.player-bar button:hover, .player-bar button[aria-pressed="true"] { border-color: var(--accent); }
+.clip { margin: 24px 0; }
+/* headline, then the video above the fold, then the pitch */
+footer .logo img { border-radius: 9px; }
+
+
+/* Video hero: centred, quiet, one product shot. */
+.hero.hero-video { padding: 88px 0 96px; background: var(--bg); }
+.hero.hero-video .wrap { grid-template-columns: minmax(0, 1fr); gap: 0; justify-items: center; text-align: center; }
+.hero-video .wrap > div:first-child { display: flex; flex-direction: column; align-items: center; }
+.hero-video .app-hero-icon { display: none; }
+.hero-video h1 { font-family: -apple-system, BlinkMacSystemFont, Inter, system-ui, sans-serif; font-weight: 700; font-size: clamp(2.8rem, 7vw, 5.5rem); line-height: 1.04; letter-spacing: -.035em; margin: 0; text-wrap: balance; }
+.hero.hero-video h1 em { background: none !important; -webkit-text-fill-color: currentColor; color: var(--muted); font-style: normal; }
+.hero-video .lead { font-size: clamp(1.15rem, 2vw, 1.5rem); line-height: 1.4; max-width: 34ch; margin: 22px auto 0; text-wrap: balance; }
+.hero-video .get { justify-content: center; margin-top: 32px; }
+.hero-video .player { max-width: 1120px; margin-top: 64px; }
+.hero-video .player video { border: 0; border-radius: 28px; box-shadow: 0 30px 80px -40px rgb(0 0 0 / .35); }
+.hero-video .player-bar { position: absolute; right: 16px; bottom: 16px; margin: 0; gap: 8px; }
+.hero-video .player-bar button { background: rgb(20 20 22 / .6); color: #fff; border: 0; font-size: .78rem; padding: 8px 14px; min-height: 36px; backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+@media (max-width: 640px) {
+  .hero.hero-video { padding: 48px 0 56px; }
+  .hero-video .player { margin-top: 40px; }
+  .hero-video .player video { border-radius: 16px; }
+  .hero-video .player-bar { position: static; justify-content: center; margin-top: 12px; }
+}
+/* Video hero: headline, pill and the whole video inside the first screen. */
+.hero.hero-video { padding: 28px 0 32px; }
+.hero-video h1 { font-size: clamp(2.2rem, 4.4vw, 3.6rem); }
+@media (min-width: 900px) { .hero-video h1 br { display: none; } .hero-video h1 em::before { content: " "; } }
+.hero-video .get { margin-top: 14px; }
+.hero-video .play-btn { flex-direction: row; align-items: center; gap: 8px; min-height: 44px; padding: 10px 22px; border-radius: 999px; }
+.hero-video .play-btn svg { width: 18px; height: 18px; }
+.hero-video .play-btn small { display: none; }
+.hero-video .play-btn strong { font-size: .95rem; }
+.hero-video .player { margin-top: 24px; max-width: min(1120px, calc((100svh - 324px) * 16 / 9)); }
+@media (max-width: 640px) { .hero.hero-video { padding: 32px 0 40px; } .hero-video .player { margin-top: 28px; max-width: 100%; } }
+/* Video hero order: headline, video, download. */
+.hero-video .wrap > div:first-child { display: contents; }
+.hero-video h1 { order: 1; }
+.hero-video .player { order: 2; }
+.hero-video .get { order: 3; margin-top: 18px; }
+.player-bar button { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; min-height: 0; padding: 0; border-radius: 50%; }
+.hero-video .player-bar button { width: 40px; min-height: 0; padding: 0; }
+.player-bar svg { width: 18px; height: 18px; fill: currentColor; }
+.player-bar svg .line { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+/* Video hero CTA: "Get it on Google Play". */
+.hero-video .play-btn { gap: 14px; min-height: 60px; padding: 10px 34px 10px 28px; border-radius: 999px; background: #0b0b0f; color: #fff; text-align: left; box-shadow: 0 0 0 1px rgb(255 255 255 / .14) inset, 0 18px 40px -16px var(--accent); transition: transform .2s ease, box-shadow .2s ease; }
+.hero-video .play-btn:hover { transform: translateY(-2px); box-shadow: 0 0 0 1px rgb(255 255 255 / .24) inset, 0 24px 48px -16px var(--accent); }
+.hero-video .play-btn svg { width: 28px; height: 28px; }
+.hero-video .play-btn small { display: block; font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; opacity: .75; }
+.hero-video .play-btn strong { display: block; font-size: 1.3rem; line-height: 1.15; }
+.hero-video .play-btn > span { display: block; }
+@media (prefers-reduced-motion: reduce) { .hero-video .play-btn { transition: none; } .hero-video .play-btn:hover { transform: none; } }

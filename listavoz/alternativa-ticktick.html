@@ -12,7 +12,6 @@
 <meta property="og:title" content="Alternativa a TickTick para recordatorios que insisten · ListaVoz">
 <meta property="og:description" content="ListaVoz y TickTick comparados: recordatorios que insisten hasta que respondes, qué es gratis y en qué es mejor TickTick.">
 <meta name="twitter:card" content="summary">
-<meta name="theme-color" content="#6a4cff">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -25,13 +24,16 @@
   .vs h1 { font-size: clamp(2.2rem, 6vw, 3.8rem); margin: 0 0 20px; }
 </style>
 <script src="../site.js" defer></script>
+<link rel="icon" href="../img/listavoz/icon-192.png">
+<link rel="apple-touch-icon" href="../img/listavoz/icon-192.png">
+<meta name="theme-color" content="#2b6a57">
 </head>
-<body class="">
+<body class="listavoz">
 
-<header class="nav">
+<header class="nav app-nav">
   <div class="wrap">
-    <a class="logo" href="../">Sonrisa</a>
-    <nav class="nav-links" aria-label="Principal"><a href="./">ListaVoz</a></nav>
+    <a class="logo" href="./"><img src="../img/listavoz/icon-192.png" alt="" width="32" height="32">ListaVoz</a>
+    <nav class="nav-links" aria-label="Principal"><a href="#compare">Comparar</a><a href="privacy.html">Privacidad</a></nav>
   </div>
 </header>
 
@@ -39,6 +41,7 @@
   <article class="wrap vs">
     <h1>Una alternativa a TickTick para recordatorios que insisten</h1>
     <p>ListaVoz crea alarmas y recordatorios hablando. Si activas la insistencia, el aviso vuelve hasta que marcas Hecho. TickTick es un gestor de tareas mucho más amplio, con su propia función «Constant Reminder».</p>
+    <video class="clip" src="../video/listavoz/es.mp4" poster="../video/listavoz/es.jpg" width="1280" height="720" controls playsinline preload="none" aria-label="Vídeo de ListaVoz, 32 segundos"></video>
     <p class="muted">Comparación revisada el 30 de diciembre de 2026. La publica Sonrisa Code, autor de ListaVoz: no somos neutrales. Las funciones y los precios pueden cambiar; comprueba las fuentes. La app y algunas fuentes están enlazadas en inglés.</p>
     <!-- PLACEHOLDER: ListaVoz no está en Google Play (404 el 30-12-2026). Al publicar: añadir el enlace, quitar noindex y este aviso. -->
     <p><strong><a href="./">ListaVoz</a> llegará pronto a Google Play.</strong></p>
@@ -59,13 +62,20 @@
     <div class="faq"><details><summary>¿La insistencia es gratis?</summary><p>Solo para una cosa a la vez. Insistir en varias es de pago.</p></details><details><summary>¿Funciona sin internet?</summary><p>Los recordatorios se guardan en el teléfono. El reconocimiento de voz lo hace el servicio de tu teléfono, que puede usar internet.</p></details><details><summary>¿Puede dejar de sonar?</summary><p>Sí. Si fuerzas la detención de la app, calla hasta que la abras. Tampoco insiste más de una semana.</p></details></div>
 
     <h2>Fuentes (consultadas el 30-12-2026)</h2>
-    <ul><li><a href="https://help.ticktick.com/articles/7374017550633402368">TickTick Help: Constant Reminder</a></li><li><a href="https://ticktick.com/upgrade">TickTick: planes y precios</a></li><li><a href="https://play.google.com/store/apps/details?id=com.ticktick.task&hl=en">Ficha de TickTick en Google Play</a></li><li><a href="privacy.html">Política de privacidad de ListaVoz</a></li></ul>
+    <ul><li><a rel="nofollow noopener" href="https://help.ticktick.com/articles/7374017550633402368">TickTick Help: Constant Reminder</a></li><li><a rel="nofollow noopener" href="https://ticktick.com/upgrade">TickTick: planes y precios</a></li><li>Ficha de TickTick en Google Play</li><li><a href="privacy.html">Política de privacidad de ListaVoz</a></li></ul>
     <p class="muted">Los nombres de otros productos son marcas de sus propietarios. Sonrisa Code no está afiliada a ellos ni cuenta con su respaldo.</p>
   </article>
 </main>
 
 <footer>
   <div class="wrap">
+    <div class="cols">
+      <div><a class="logo" href="./"><img src="../img/listavoz/icon-192.png" alt="" width="32" height="32">ListaVoz</a><p class="muted">Dilo una vez y queda guardado como recordatorio.</p></div>
+      <div id="compare"><h5>Comparar</h5><ul><li><a href="vs-google-tasks.html">vs Google Tasks</a></li><li><a href="vs-todoist.html">vs Todoist</a></li><li><a href="vs-any-do.html">vs Any.do</a></li><li><a href="alternativa-ticktick.html">Alternativa a TickTick (ES)</a></li></ul></div>
+      <div><h5>Legal</h5><ul><li><a href="privacy.html">Política de privacidad</a></li></ul></div>
+      <div><h5>Ayuda</h5><ul><li><a href="./#faq">FAQ</a></li><li><a href="mailto:nilopc@gmail.com">Contacto</a></li></ul></div>
+    </div>
+    <div class="more-apps"><h5>Más apps</h5><ul><li><a href="../music-player/"><img src="../img/music/icon-192.png" alt="" width="44" height="44" loading="lazy"><span><strong>Sonrisa Music Player</strong>Tu música local, bonita y rápida.</span></a></li><li><a href="../gallery/"><img src="../img/gallery/icon-192.png" alt="" width="44" height="44" loading="lazy"><span><strong>Sonrisa Gallery</strong>Tus fotos, por día, semana, mes o año.</span></a></li><li><a href="../wifi/"><img src="../img/wifi/icon-192.png" alt="" width="44" height="44" loading="lazy"><span><strong>Sonrisa Wi‑Fi</strong>Escanea la pegatina del router y conéctate.</span></a></li></ul></div>
     <div class="fine"><span>© 2026 Sonrisa Code, made by <a class="by" href="https://nilportugues.com">NilPortugues.com</a></span><span>Google Play and the Google Play logo are trademarks of Google LLC.</span></div>
   </div>
 </footer>

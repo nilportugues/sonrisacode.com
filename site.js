@@ -105,3 +105,73 @@
     x0 = null;
   });
 })();
+
+// Promo videos: load when in view, and play only the most visible one.
+(() => {
+  const players = [...document.querySelectorAll('.player')];
+  if (!players.length) return;
+  const auto = 'IntersectionObserver' in window
+    && !matchMedia('(prefers-reduced-motion: reduce)').matches
+    && !navigator.connection?.saveData;
+  const icon = (d) => `<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
+  const PLAY = '<path d="M8 5.5v13l11-6.5z"/>';
+  const PAUSE = '<path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/>';
+  const SPEAKER = '<path d="M4 9v6h4l5 4V5L8 9z"/>';
+  const MUTED = SPEAKER + '<path class="line" d="m16 9.5 5 5m0-5-5 5"/>';
+  const LOUD = SPEAKER + '<path class="line" d="M16 9a4.5 4.5 0 0 1 0 6m2.5-9a8.5 8.5 0 0 1 0 12"/>';
+  const ratio = new Map();
+  let chosen = null; // the player the visitor pressed play on
+
+  const load = (v) => { if (!v.src) v.src = v.dataset.src; };
+  const play = (v) => { load(v); v.play().catch(() => {}); };
+
+  const pick = () => {
+    if (chosen && ratio.get(chosen) === 0) chosen = null;
+    let best = chosen;
+    if (!best && auto) {
+      let top = 0.5;
+      players.forEach((p) => { if (!p.userPaused && ratio.get(p) > top) { best = p; top = ratio.get(p); } });
+    }
+    players.forEach((p) => {
+      const v = p.querySelector('video');
+      if (p === best) { if (v.paused) play(v); } else if (!v.paused) v.pause();
+    });
+  };
+
+  players.forEach((p) => {
+    const v = p.querySelector('video');
+    const playBtn = p.querySelector('.p-play');
+    const soundBtn = p.querySelector('.p-sound');
+    const sync = () => {
+      playBtn.innerHTML = icon(v.paused ? PLAY : PAUSE);
+      playBtn.setAttribute('aria-label', v.paused ? 'Play video' : 'Pause video');
+      soundBtn.innerHTML = icon(v.muted ? MUTED : LOUD);
+      soundBtn.setAttribute('aria-label', 'Sound');
+      soundBtn.setAttribute('aria-pressed', String(!v.muted));
+    };
+    ['play', 'pause', 'volumechange'].forEach((e) => v.addEventListener(e, sync));
+    playBtn.addEventListener('click', () => {
+      p.userPaused = !v.paused;
+      chosen = v.paused ? p : null;
+      if (chosen) players.forEach((o) => { if (o !== p) o.querySelector('video').pause(); });
+      if (v.paused) play(v); else v.pause();
+    });
+    soundBtn.addEventListener('click', () => {
+      v.muted = !v.muted;
+      if (!v.muted) {
+        chosen = p; p.userPaused = false;
+        players.forEach((o) => { if (o !== p) { const w = o.querySelector('video'); w.pause(); w.muted = true; } });
+        play(v);
+      }
+    });
+    sync();
+  });
+
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => ratio.set(e.target.closest('.player'), e.isIntersecting ? e.intersectionRatio : 0));
+      pick();
+    }, { threshold: [0, 0.25, 0.5, 0.6, 0.75, 0.9, 1] });
+    players.forEach((p) => io.observe(p.querySelector('video')));
+  }
+})();

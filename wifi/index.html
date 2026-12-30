@@ -12,8 +12,6 @@
 <meta property="og:description" content="Point your camera at your router's sticker and connect without typing the password. No accounts, no ads.">
 <meta property="og:image" content="https://sonrisacode.com/img/wifi/icon.png">
 <meta name="twitter:card" content="summary">
-<meta name="theme-color" content="#1e6bff">
-<link rel="icon" href="../img/wifi/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -22,41 +20,34 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Sonrisa Wi-Fi","operatingSystem":"Android","applicationCategory":"UtilitiesApplication","url":"https://sonrisacode.com/wifi/","image":"https://sonrisacode.com/img/wifi/icon.png","downloadUrl":"https://play.google.com/store/apps/details?id=com.nilportugues.sonrisa_wifi"}
 </script>
+<link rel="icon" href="../img/wifi/icon-192.png">
+<link rel="apple-touch-icon" href="../img/wifi/icon-192.png">
+<meta name="theme-color" content="#1e6bff">
 </head>
 <body class="wifi">
 
-<header class="nav">
+<header class="nav app-nav">
   <div class="wrap">
-    <a class="logo" href="../"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#fff" stroke="#17141f" stroke-width="2"/><path d="M9.5 18.5c3.4 4.4 9.6 4.4 13 0" stroke="#17141f" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M10 12.5c1-1.3 2.8-1.3 3.8 0M18.2 12.5c1-1.3 2.8-1.3 3.8 0" stroke="#17141f" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>Sonrisa</a>
-    <nav class="nav-links">
-      <a href="../music-player/"><img src="../img/music/icon-192.png" alt="" width="22" height="22">Music Player</a>
-      <a href="../gallery/"><img src="../img/gallery/icon-192.png" alt="" width="22" height="22">Gallery</a>
-      <a href="../wifi/" aria-current="page"><img src="../img/wifi/icon-192.png" alt="" width="22" height="22">Wi‑Fi</a>
-      <a href="../listavoz/"><img src="../img/listavoz/icon-192.png" alt="" width="22" height="22">ListaVoz</a>
-    </nav>
+    <a class="logo" href="./"><img src="../img/wifi/icon-192.png" alt="" width="32" height="32">Sonrisa Wi‑Fi</a>
+    <nav class="nav-links" aria-label="Main"><a class="anchor" href="#screens">Screens</a><a class="anchor" href="#features">Features</a><a class="anchor" href="#faq">FAQ</a><a href="#compare">Compare</a><a href="privacy.html">Privacy</a><a class="nav-cta" href="https://play.google.com/store/apps/details?id=com.nilportugues.sonrisa_wifi">Get it</a></nav>
   </div>
 </header>
 
 <main>
-  <section class="hero">
-    <div class="blobs"><div class="blob a"></div><div class="blob b"></div><div class="blob c"></div></div>
+  <section class="hero hero-video">
     <div class="wrap">
       <div>
         <img class="app-hero-icon reveal" src="../img/wifi/icon-192.png" alt="Sonrisa Wi‑Fi icon" width="116" height="116">
-        <h1 class="reveal d1">Point. Read.<br><em>Connected.</em></h1>
-        <p class="lead reveal d2">Aim your camera at the sticker on your router and your phone reads the Wi‑Fi name and password for you. No more squinting at tiny letters or typing a long password by hand.</p>
-        <div class="get reveal d3" id="download">
+        <h1 class="reveal d1">Scan your router sticker. Get online.</h1>
+        <div class="get" id="download">
           <a class="play-btn" href="https://play.google.com/store/apps/details?id=com.nilportugues.sonrisa_wifi"><svg viewBox="0 0 28 30" aria-hidden="true"><path fill="#00d7fe" d="M1.5 1.2 15.6 15 1.5 28.8C1 28.5.8 28 .8 27.3V2.7c0-.7.2-1.2.7-1.5z"/><path fill="#ffce00" d="m20.3 19.7-4.7-4.7 4.7-4.7 5.6 3.2c1.6.9 1.6 2.4 0 3.3z"/><path fill="#ff3a44" d="M20.3 19.7 15.6 15 1.5 28.8c.5.5 1.4.6 2.4 0z"/><path fill="#00f076" d="M20.3 10.3 3.9 1c-1-.6-1.9-.5-2.4 0L15.6 15z"/></svg><span><small>Get it on</small><strong>Google Play</strong></span></a>
-          <div class="qr-card"><img src="../img/wifi/qr.svg" alt="QR code to download Sonrisa Wi‑Fi on Google Play" width="92" height="92"><div><strong>Scan to install</strong><span>Point your phone's camera here</span></div></div>
         </div>
       </div>
-      <div class="stage reveal d2" aria-hidden="true">
-        <div class="phone p2"><img src="../img/wifi/result.jpg" alt="" width="540" height="1200"></div>
-        <div class="phone p3"><img src="../img/wifi/dark.jpg" alt="" width="540" height="1200"></div>
-        <div class="phone p1"><img src="../img/wifi/scan.jpg" alt="" width="540" height="1200"></div>
-        <div class="badge-float one">📷 QR codes &amp; printed text</div>
-        <div class="badge-float two">✈️ Works offline</div>
-      </div>
+      <figure class="player reveal d2">
+  <video data-src="../video/wifi/en.mp4" poster="../video/wifi/en.jpg" width="1280" height="720" muted loop playsinline preload="none" aria-label="Sonrisa Wi‑Fi promo video, 32 seconds"></video>
+  <div class="player-bar"><button type="button" class="p-play" aria-label="Play video">Play</button><button type="button" class="p-sound" aria-pressed="false">Sound off</button></div>
+  <noscript><a href="../video/wifi/en.mp4">Watch the video</a></noscript>
+</figure>
     </div>
   </section>
 
@@ -139,9 +130,9 @@
       <h2>Your password stays with you.</h2>
       <p>No accounts and no ads. The sticker is read on your phone, it works without an internet connection, and nothing you scan is sent anywhere. The app sends anonymous usage statistics (never what you scan), which you can turn off in Settings.</p>
       <div class="stats">
-        <div><b>0</b><span>accounts</span></div>
-        <div><b>0</b><span>scans uploaded</span></div>
-        <div><b>0</b><span>ad trackers</span></div>
+        <div><b>100%</b><span>account-free</span></div>
+        <div><b>100%</b><span>on-device scanning</span></div>
+        <div><b>100%</b><span>ad-tracker-free</span></div>
       </div>
       <a class="link" href="privacy.html">Read the privacy policy →</a>
     </div>
@@ -168,7 +159,6 @@
       <p>Get Sonrisa Wi‑Fi on Google Play and connect straight from your router's sticker.</p>
       <div class="get">
         <a class="play-btn" href="https://play.google.com/store/apps/details?id=com.nilportugues.sonrisa_wifi"><svg viewBox="0 0 28 30" aria-hidden="true"><path fill="#00d7fe" d="M1.5 1.2 15.6 15 1.5 28.8C1 28.5.8 28 .8 27.3V2.7c0-.7.2-1.2.7-1.5z"/><path fill="#ffce00" d="m20.3 19.7-4.7-4.7 4.7-4.7 5.6 3.2c1.6.9 1.6 2.4 0 3.3z"/><path fill="#ff3a44" d="M20.3 19.7 15.6 15 1.5 28.8c.5.5 1.4.6 2.4 0z"/><path fill="#00f076" d="M20.3 10.3 3.9 1c-1-.6-1.9-.5-2.4 0L15.6 15z"/></svg><span><small>Get it on</small><strong>Google Play</strong></span></a>
-        <div class="qr-card"><img src="../img/wifi/qr.svg" alt="QR code to download Sonrisa Wi‑Fi on Google Play" width="92" height="92"><div><strong>Scan to install</strong><span>On your Android phone</span></div></div>
       </div>
     </div>
   </section>
@@ -177,11 +167,12 @@
 <footer>
   <div class="wrap">
     <div class="cols">
-      <div><a class="logo" href="../">Sonrisa</a><p class="muted">Little Android apps that make you smile.</p></div>
-      <div><h5>Apps</h5><ul><li><a class="app-link" href="../music-player/"><img src="../img/music/icon-192.png" alt="" width="22" height="22">Music Player</a></li><li><a class="app-link" href="../gallery/"><img src="../img/gallery/icon-192.png" alt="" width="22" height="22">Gallery</a></li><li><a class="app-link" href="./"><img src="../img/wifi/icon-192.png" alt="" width="22" height="22">Wi‑Fi</a></li><li><a class="app-link" href="../listavoz/"><img src="../img/listavoz/icon-192.png" alt="" width="22" height="22">ListaVoz</a></li></ul></div>
+      <div><a class="logo" href="./"><img src="../img/wifi/icon-192.png" alt="" width="32" height="32">Sonrisa Wi‑Fi</a><p class="muted">Scan your router’s sticker and connect.</p></div>
+      <div id="compare"><h5>Compare</h5><ul><li><a href="vs-wifi-qrcode-password-scanner.html">vs WiFi QrCode Password Scanner</a></li><li><a href="vs-wifi-password-show-scan-qr.html">vs Wifi Password Show</a></li><li><a href="vs-wifi-qr-code-scanner-password.html">vs WiFi QR Code Scanner</a></li><li><a href="escanear-pegatina-router.html" hreflang="es">Escanear la pegatina del router (ES)</a></li></ul></div>
       <div><h5>Legal</h5><ul><li><a href="privacy.html">Privacy policy</a></li></ul></div>
-      <div><h5>Support</h5><ul><li><a href="#faq">FAQ</a></li><li><a href="escanear-pegatina-router.html" hreflang="es">Escanear la pegatina del router (ES)</a></li><li><a href="mailto:nilopc@gmail.com">Contact us</a></li></ul></div>
+      <div><h5>Support</h5><ul><li><a href="#faq">FAQ</a></li><li><a href="mailto:nilopc@gmail.com">Contact us</a></li></ul></div>
     </div>
+    <div class="more-apps"><h5>More apps</h5><ul><li><a href="../music-player/"><img src="../img/music/icon-192.png" alt="" width="44" height="44" loading="lazy"><span><strong>Sonrisa Music Player</strong>Your local music, beautiful and fast.</span></a></li><li><a href="../gallery/"><img src="../img/gallery/icon-192.png" alt="" width="44" height="44" loading="lazy"><span><strong>Sonrisa Gallery</strong>Your photos, sorted by day, week, month or year.</span></a></li><li><a href="../listavoz/"><img src="../img/listavoz/icon-192.png" alt="" width="44" height="44" loading="lazy"><span><strong>SayList</strong>Say it once and it’s saved as a reminder.</span></a></li></ul></div>
     <div class="fine"><span>© 2026 Sonrisa Code, made by <a class="by" href="https://nilportugues.com">NilPortugues.com</a></span><span>Google Play and the Google Play logo are trademarks of Google LLC.</span></div>
   </div>
 </footer>

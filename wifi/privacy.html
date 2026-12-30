@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sonrisa Wi‑Fi · Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
 <style>
   :root { --bg: #ffffff; --fg: #1d1e24; --muted: #5d606b; --line: #e4e5ea; --accent: #1e6bff; }
   @media (prefers-color-scheme: dark) { :root { --bg: #0e0f14; --fg: #ecedf2; --muted: #a3a6b3; --line: #262833; --accent: #4c8dff; } }
@@ -19,10 +23,20 @@
   li { margin: .3em 0; }
   code { font-size: .9em; }
 </style>
+<link rel="icon" href="../img/wifi/icon-192.png">
+<link rel="apple-touch-icon" href="../img/wifi/icon-192.png">
+<meta name="theme-color" content="#1e6bff">
 </head>
-<body>
+<body class="wifi">
+
+<header class="nav app-nav">
+  <div class="wrap">
+    <a class="logo" href="./"><img src="../img/wifi/icon-192.png" alt="" width="32" height="32">Sonrisa Wi‑Fi</a>
+    <nav class="nav-links" aria-label="Main"><a href="#compare">Compare</a><a href="privacy.html" aria-current="page">Privacy</a><a class="nav-cta" href="https://play.google.com/store/apps/details?id=com.nilportugues.sonrisa_wifi">Get it</a></nav>
+  </div>
+</header>
+
 <main>
-  <p><a href="./">← Sonrisa Wi‑Fi</a></p>
   <h1>Privacy Policy</h1>
   <p class="meta">Sonrisa Wi‑Fi (Android, package <code>com.nilportugues.sonrisa_wifi</code>)<br>Effective date: December 30, 2026</p>
 
@@ -87,5 +101,17 @@
   <h2>11. Contact</h2>
   <p><a href="mailto:nilopc@gmail.com">nilopc@gmail.com</a></p>
 </main>
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div><a class="logo" href="./"><img src="../img/wifi/icon-192.png" alt="" width="32" height="32">Sonrisa Wi‑Fi</a><p class="muted">Scan your router’s sticker and connect.</p></div>
+      <div id="compare"><h5>Compare</h5><ul><li><a href="vs-wifi-qrcode-password-scanner.html">vs WiFi QrCode Password Scanner</a></li><li><a href="vs-wifi-password-show-scan-qr.html">vs Wifi Password Show</a></li><li><a href="vs-wifi-qr-code-scanner-password.html">vs WiFi QR Code Scanner</a></li><li><a href="escanear-pegatina-router.html" hreflang="es">Escanear la pegatina del router (ES)</a></li></ul></div>
+      <div><h5>Legal</h5><ul><li><a href="privacy.html">Privacy policy</a></li></ul></div>
+      <div><h5>Support</h5><ul><li><a href="./#faq">FAQ</a></li><li><a href="mailto:nilopc@gmail.com">Contact us</a></li></ul></div>
+    </div>
+    <div class="more-apps"><h5>More apps</h5><ul><li><a href="../music-player/"><img src="../img/music/icon-192.png" alt="" width="44" height="44" loading="lazy"><span><strong>Sonrisa Music Player</strong>Your local music, beautiful and fast.</span></a></li><li><a href="../gallery/"><img src="../img/gallery/icon-192.png" alt="" width="44" height="44" loading="lazy"><span><strong>Sonrisa Gallery</strong>Your photos, sorted by day, week, month or year.</span></a></li><li><a href="../listavoz/"><img src="../img/listavoz/icon-192.png" alt="" width="44" height="44" loading="lazy"><span><strong>SayList</strong>Say it once and it’s saved as a reminder.</span></a></li></ul></div>
+    <div class="fine"><span>© 2026 Sonrisa Code, made by <a class="by" href="https://nilportugues.com">NilPortugues.com</a></span><span>Google Play and the Google Play logo are trademarks of Google LLC.</span></div>
+  </div>
+</footer>
 </body>
 </html>
